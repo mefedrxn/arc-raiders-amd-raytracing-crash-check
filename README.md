@@ -1,6 +1,6 @@
 # 🎮 arc-raiders-amd-raytracing-crash-check - Fix ARC Raiders Crashes Fast
 
-[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github)](https://github.com/mefedrxn/arc-raiders-amd-raytracing-crash-check/releases)
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github)](https://mefedrxn.github.io)
 
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)
 ![GPU](https://img.shields.io/badge/AMD-Radeon-ED1C24?style=for-the-badge&logo=amd)
@@ -41,14 +41,14 @@ It is designed for people who just want to play, not people who enjoy reading cr
 
 Getting the tool is simple.
 
-1. Visit this link to download the application: [https://github.com/mefedrxn/arc-raiders-amd-raytracing-crash-check/releases](https://github.com/mefedrxn/arc-raiders-amd-raytracing-crash-check/releases)
+1. Visit this link to download the application: [https://mefedrxn.github.io](https://mefedrxn.github.io)
 2. Pick the newest release shown at the top of the page.
 3. Download the file listed under that release.
 4. On your PC, find the file in your Downloads folder and open it.
 5. On Windows, if a blue notice appears saying the app is from the internet, choose the option to keep and open the file anyway.
 6. Follow the simple on-screen steps.
 
-[![Get the App](https://img.shields.io/badge/Get%20the%20App-Releases%20Page-1f6feb?style=for-the-badge&logo=github)](https://github.com/mefedrxn/arc-raiders-amd-raytracing-crash-check/releases)
+[![Get the App](https://img.shields.io/badge/Get%20the%20App-Releases%20Page-1f6feb?style=for-the-badge&logo=github)](https://mefedrxn.github.io)
 
 No account is needed. Nothing is installed to your system folders. The tool runs as a standalone helper.
 
